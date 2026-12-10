@@ -1,0 +1,1 @@
+{"compilerOptions":{"target":"ES2020","module":"none","strict":true,"outFile":"assets/app.js","lib":["ES2020","DOM"],"skipLibCheck":true,"noEmitOnError":true},"files":["src/app.ts"]}
