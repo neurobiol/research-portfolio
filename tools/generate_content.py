@@ -32,11 +32,10 @@ shorts = {
     'Graduate research': 'Graduate research',
     'Contact': 'Contact'
 }
-
 for i in range(1,len(parts),2):
  name=parts[i]; body=parts[i+1].strip().removesuffix('---').strip()
  if name=='Contents': continue
-  category=shorts.get(name.strip(), name.strip()); sid=slug(name.strip())
+ category=shorts.get(name.strip(), name.strip()); sid=slug(name.strip())
  section={'id':sid,'title':name,'label':category,'groups':[]}
  # H3 + H4 blocks, preserving all their content. List-based groups split into independently searchable entries.
  chunks=re.split(r'^#{3,4} (.+)$',body,flags=re.M)
