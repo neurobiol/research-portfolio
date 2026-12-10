@@ -315,7 +315,7 @@ My wider research includes quantum biology, computational neuroscience, memory a
 
 This proposal investigates whether models of resting brain activity can help explain and estimate how different brain regions respond during movement. It uses resting-state and motor-task functional MRI (fMRI) recordings from the Human Connectome Project, together with anatomical brain connectivity, to study relationships between spontaneous brain activity and movement-related responses.
 
-The study compares four computational brain-network models: two networks of coupled Stuart–Landau oscillators with 80% and 20% of their local connections retained, a simpler single-oscillator model, and a linear stochastic model. The 80%-retained network follows a recent quantum-like (QL) modelling approach in which the spectral structure of interacting classical oscillators motivates the QL interpretation.
+The study compares four computational brain-network models: two networks of coupled Stuart–Landau oscillators with 80% and 20% of their local connections retained, a simpler single-oscillator model, and a linear stochastic model. The 80%-retained network follows a recent quantum-like (QL) modeling approach in which the spectral structure of interacting classical oscillators motivates the QL interpretation.
 
 The analysis has three main objectives:
 

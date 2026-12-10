@@ -10,7 +10,7 @@ This FAQ accompanies the presentation *The Brain’s Energy Puzzle*. It distingu
 1. [General questions about the brain energy puzzle](#1-general-questions-about-the-brain-energy-puzzle)
 2. [Neurons, hemispherectomy and biological networks](#2-neurons-hemispherectomy-and-biological-networks)
 3. [Mathematics and brain oscillations](#3-mathematics-and-brain-oscillations)
-4. [Quantum and quantum-like modelling](#4-quantum-and-quantum-like-modelling)
+4. [Quantum and quantum-like modeling](#4-quantum-and-quantum-like-modeling)
 5. [Energy efficiency and synaptic integration](#5-energy-efficiency-and-synaptic-integration)
 6. [AI, machine learning and reinforcement learning](#6-ai-machine-learning-and-reinforcement-learning)
 7. [LLM training and evaluation](#7-llm-training-and-evaluation)
@@ -107,7 +107,7 @@ Not in this particular simulation. It illustrates what conventional power analys
 **Can this help investigate anxiety?**  
 Potentially, by identifying changes in phase relationships that conventional power measurements might miss.
 
-## 4. Quantum and quantum-like modelling
+## 4. Quantum and quantum-like modeling
 
 **Are you suggesting that the brain is a quantum computer?**  
 No. We are testing whether particular quantum or quantum-like mechanisms offer explanatory advantages.
