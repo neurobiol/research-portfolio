@@ -6,6 +6,8 @@ I develop computational models, simulation-based learning environments and repro
 
 My wider research includes quantum biology, computational neuroscience, memory and plasticity, artificial life, transcriptomics, quantum sensing, and AI and cognition. This portfolio brings together independent research, collaborative publications, professional AI evaluation, graduate research, scientific dissemination, teaching and mentoring.
 
+## There is always more to explore. 
+
 ---
 
 ## Contents
@@ -48,16 +50,17 @@ My wider research includes quantum biology, computational neuroscience, memory a
   **Selected results:** Conducted 60 parameter optimizations across four model families and trained fitted Q-learning agents on 270,000 simulated transitions across three seeds.
 
 - **Fundamental Limits of Artificial Intelligence and Physical Computation**  
-  **Status:** Manuscript submitted to *Physical Review E* (see *Can Biology Realize Quantum Undecidability?* below)  
+    **Status:** Research completed; manuscript submitted to *Physical Review E*
   **Collaboration:** University of British Columbia, Canada  
   **Research focus:** Algorithmic undecidability, Gödel incompleteness, formal verification, and the potential dependence of general intelligence on its physical substrate.  
-  **AI relevance:** Distinguishes solving verifiable individual problems from deciding entire undecidable problem families, with implications for AI-assisted mathematical discovery and automated reasoning. The proposed biological realization and implications for AGI remain conditional.
+  **AI relevance:** Investigates the distinction between solving verifiable individual problems and deciding entire undecidable problem families, with implications for AI-assisted mathematical discovery, automated reasoning, and the theoretical limits of computational intelligence.  
+  **Future directions:** AI-guided experimental design, constructive mimicry, and investigation of the conditional hardware requirements of artificial general intelligence.
 
 ### LLM evaluation and benchmark development
 
 - **Comparative LLM Evaluation and AI Psychology**  
-  **Role:** Researcher  
-  **Status:** Graduate coursework completed; further research ongoing  
+    **Role:** Graduate student  
+  **Status:** Graduate coursework completed  
   **Context:** PSYCH 650, University of Waterloo  
   **Research focus:** Cross-model benchmarking, self-presentation, prompt sensitivity, scientific decision-making, multimodal reasoning, and AI respondent detection.  
   **Selected results:** Comparative sentiment annotation of 10,000 text samples using ChatGPT and Gemini, with 88.89% inter-model agreement and Cohen’s kappa of 0.739 (agreement, not accuracy against human ground truth).
@@ -66,7 +69,7 @@ My wider research includes quantum biology, computational neuroscience, memory a
   **Role:** Independent contractor  
   **Period:** August–October 2026  
   **Activities:** Designed challenging scientific research tasks, particularly in advanced physics, supplied verified reference solutions, and assessed model reasoning errors for supervised training data and LLM evaluation.  
-  **Benchmark development:** Designed a scientific research task with verifiable outcomes in a terminal-based evaluation environment, intended for contribution to Terminal-Bench. Acceptance or inclusion has not yet been confirmed.
+    **Benchmark development:** Designed scientific research tasks with verifiable outcomes in a terminal-based evaluation environment, intended for contribution to Terminal-Bench.
 
 ### Applied language models
 
@@ -259,7 +262,7 @@ My wider research includes quantum biology, computational neuroscience, memory a
 - **Geometry, Plasticity, and Memory in Cellular Automata with Quantum-Like Hidden States** — Poster presentation.
 - **Quantum Biology and Artificial Life Special Session** — Co-organizer.
 
-#### QIP
+#### Quantum Information and Probability: from Foundations to Engineering (QIP26)
 *Växjö, Sweden | June 9–12, 2026*
 
 - **Quantum-Like Memory Dynamics from Benchmark Models to Neurodegenerative Data** — Oral presentation.
@@ -276,7 +279,7 @@ My wider research includes quantum biology, computational neuroscience, memory a
 - **Identifying Parkinson’s Disease Signatures Using Quantum-Like Graphs** — Poster presentation.
 - **Award:** Graduate Dissemination Award, University of Waterloo.
 
-#### PATH
+#### Pursuits in Applied and Theoretical Science (PATh) Symposium 2026
 *University of Waterloo, Canada | April 2026*
 
 - **Multilayer Graph-State Models of Plasticity and Adaptation in Brain-Relevant Networks** — Poster presentation and flash talk.
@@ -310,7 +313,7 @@ My wider research includes quantum biology, computational neuroscience, memory a
 
 **Period:** October–December 2026
 
-This thesis investigates whether models of resting brain activity can help explain and estimate how different brain regions respond during movement. It uses resting-state and motor-task functional MRI (fMRI) recordings from the Human Connectome Project, together with anatomical brain connectivity, to study relationships between spontaneous brain activity and movement-related responses.
+This proposal investigates whether models of resting brain activity can help explain and estimate how different brain regions respond during movement. It uses resting-state and motor-task functional MRI (fMRI) recordings from the Human Connectome Project, together with anatomical brain connectivity, to study relationships between spontaneous brain activity and movement-related responses.
 
 The study compares four computational brain-network models: two networks of coupled Stuart–Landau oscillators with 80% and 20% of their local connections retained, a simpler single-oscillator model, and a linear stochastic model. The 80%-retained network follows a recent quantum-like (QL) modelling approach in which the spectral structure of interacting classical oscillators motivates the QL interpretation.
 
@@ -322,7 +325,7 @@ The analysis has three main objectives:
 
 The study also examines whether the models capture differences between left- and right-sided motor responses and whether individual resting-state measurements improve the estimates.
 
-The term *quantum-like* refers to mathematical properties of the oscillator networks, not evidence of microscopic quantum processes in the brain. By comparing quantum-like-motivated and classical models under the same evaluation framework, the thesis aims to clarify whether the additional network structure provides a measurable advantage in understanding brain activity at rest and during movement.
+The term *quantum-like* refers to mathematical properties of the oscillator networks, not evidence of microscopic quantum processes in the brain. By comparing quantum-like-motivated and classical models under the same evaluation framework, the proposal aims to clarify whether the additional network structure provides a measurable advantage in understanding brain activity at rest and during movement.
 
 **Status:** MSc research proposal developed. The proposed work includes HCP data preparation, model implementation, independent resting-state evaluation, motor-response estimation, and reproducible computational analysis.
 
@@ -330,7 +333,7 @@ The term *quantum-like* refers to mathematical properties of the oscillator netw
 
 **Period:** August–September 2026
 
-This thesis asks whether relationships among neural signals carry information about experimentally defined brain states beyond local signal power. It studies two domains:
+This proposal asks whether relationships among neural signals carry information about experimentally defined brain states beyond local signal power. It studies two domains:
 
 - working-memory conditions in public electroencephalography datasets; and
 - consciousness-related conditions involving responsiveness under propofol and reported visual awareness.
@@ -347,6 +350,6 @@ The electrophysiological signals remain classical. The term *quantum-like* refer
 
 ## Contact
 
-There is always more to explore. For questions about ongoing projects or potential research collaborations, please contact me at [yhgoolam@uwaterloo.ca](mailto:yhgoolam@uwaterloo.ca).
+For questions about ongoing projects or potential research collaborations, please contact me at [yhgoolam@uwaterloo.ca](mailto:yhgoolam@uwaterloo.ca).
 
 Last updated: December 10, 2026.
