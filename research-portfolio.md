@@ -6,7 +6,7 @@ I develop computational models, simulation-based learning environments and repro
 
 My wider research includes quantum biology, computational neuroscience, memory and plasticity, artificial life, transcriptomics, quantum sensing, and AI and cognition. This portfolio brings together independent research, collaborative publications, professional AI evaluation, graduate research, scientific dissemination, teaching and mentoring.
 
-## There is always more to explore. 
+**There is always more...**
 
 ---
 

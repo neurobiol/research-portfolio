@@ -22,11 +22,21 @@ def render(s, in_doc=False):
 raw=(root/'research-portfolio.md').read_text()
 parts=re.split(r'^## (.+)$',raw,flags=re.M); intro=parts[0].split('---')[0].split('\n',1)[1].strip()
 sections=[]
-shorts=['AI & inference','Engineering','Publications','Funding','Teaching & service','Conferences','Graduate research','Contact']
+shorts = {
+    'AI, intelligent inference, and scientific discovery': 'AI & inference',
+    'Professional engineering experience': 'Engineering',
+    'Manuscripts, preprints, and collaborative research': 'Publications',
+    'Funding and proposal activities': 'Funding',
+    'Teaching, mentoring, and service': 'Teaching & service',
+    'Conference presentations, invited talks, and scientific engagement': 'Conferences',
+    'Graduate research': 'Graduate research',
+    'Contact': 'Contact'
+}
+
 for i in range(1,len(parts),2):
  name=parts[i]; body=parts[i+1].strip().removesuffix('---').strip()
  if name=='Contents': continue
- category=shorts[len(sections)]; sid=slug(name)
+  category=shorts.get(name.strip(), name.strip()); sid=slug(name.strip())
  section={'id':sid,'title':name,'label':category,'groups':[]}
  # H3 + H4 blocks, preserving all their content. List-based groups split into independently searchable entries.
  chunks=re.split(r'^#{3,4} (.+)$',body,flags=re.M)
